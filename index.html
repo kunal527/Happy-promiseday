@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Legendary Promise For Pratibha ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Intro Screen */
+#intro{
+position:fixed;
+width:100%;
+height:100vh;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:1000;
+}
+
+#intro h1{
+font-size:30px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px pink;}
+to{text-shadow:0 0 30px red;}
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:red;
+font-size:16px;
+cursor:pointer;
+margin-top:20px;
+}
+
+/* Floating Hearts */
+.heart{
+position:fixed;
+bottom:-10px;
+color:white;
+font-size:20px;
+animation: float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-100vh);}
+}
+
+/* Gallery */
+.gallery{
+margin-top:40px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.gallery img{
+width:250px;
+height:300px;
+border-radius:20px;
+object-fit:cover;
+box-shadow:0 0 20px white;
+transition:0.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+box-shadow:0 0 40px red;
+}
+
+/* Ring */
+#ring{
+margin-top:30px;
+font-size:60px;
+animation: spin 4s linear infinite;
+}
+
+@keyframes spin{
+100%{transform:rotate(360deg);}
+}
+
+/* Love Letter */
+#letter{
+display:none;
+margin-top:30px;
+padding:20px;
+background:rgba(255,255,255,0.2);
+border-radius:20px;
+width:80%;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* Secret */
+#secret{
+display:none;
+margin-top:30px;
+font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+<h1>For The Most Beautiful Girl In My Life 💖</h1>
+<button onclick="startExperience()">Tap To Begin Our Forever ✨</button>
+</div>
+
+<h1>Happy Promise Day Pratibha ❤️</h1>
+
+<div id="ring">💍</div>
+
+<p>I promise to love you in every distance, every mood, every lifetime 💖</p>
+
+<div class="gallery">
+<img src="photos/photo1.jpg">
+<img src="photos/photo2.jpg">
+<img src="photos/photo3.jpg">
+</div>
+
+<button onclick="showLetter()">Open My Love Letter 💌</button>
+
+<div id="letter">
+Pratibha (Chikku) ❤️  
+
+On this Promise Day,  
+I promise to protect your smile,  
+to hold your heart gently,  
+to fight every distance,  
+and to always choose you — every single day.  
+
+You are my today, my tomorrow, my forever. 💍  
+— Kunal
+</div>
+
+<button onclick="unlockSecret()">Unlock Secret Promise 🔐</button>
+
+<div id="secret">
+<h2>Secret Promise Activated 🎆</h2>
+I Promise I Will Marry You One Day Pratibha 💖  
+No matter what happens. Forever Means Forever.
+</div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<script>
+
+/* Start */
+function startExperience(){
+document.getElementById("intro").style.display="none";
+document.getElementById("bgMusic").play();
+createHearts();
+}
+
+/* Hearts */
+function createHearts(){
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>{heart.remove();},6000);
+},500);
+}
+
+/* Letter */
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+/* Secret with Password */
+function unlockSecret(){
+let pass=prompt("Enter Our Secret Code ❤️");
+if(pass==="PRATIBHA❤️KUNAL"){
+document.getElementById("secret").style.display="block";
+fireworks();
+}else{
+alert("Wrong password 😭 Try Again");
+}
+}
+
+/* Fireworks */
+function fireworks(){
+for(let i=0;i<20;i++){
+let fw=document.createElement("div");
+fw.innerHTML="🎆";
+fw.style.position="fixed";
+fw.style.left=Math.random()*100+"vw";
+fw.style.top=Math.random()*100+"vh";
+fw.style.fontSize="30px";
+document.body.appendChild(fw);
+setTimeout(()=>fw.remove(),2000);
+}
+}
+</script>
+
+</body>
+</html>
